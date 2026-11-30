@@ -11,8 +11,8 @@ layers:
   - R
   - Y
   - P
-  - E
   - I
+  - E
   - A
   - O
   - '-'
@@ -22,7 +22,7 @@ layers:
   - N
   - S
   - H
-  - Z
+  - J
   - X
   - C
   - V
@@ -32,7 +32,7 @@ layers:
   - G
   - D
   - M
-  - J
+  - Z
   - B
   - LEFT GUI
   - LEFT CONTROL
@@ -133,8 +133,8 @@ layers:
   - Gui+Ctl+Q
   - {t: ▽, type: trans}
   - Alt+Gui+UP ARROW
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+,
+  - Alt+.
   - {t: ▽, type: trans}
   - Ctl+Gui+LEFT ARROW
   - Ctl+UP ARROW
